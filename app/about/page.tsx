@@ -75,7 +75,7 @@ export default function AboutPage() {
       <div className="container-x">
         <div className="relative aspect-[21/9] rounded-3xl overflow-hidden bg-canvas border border-line">
           <Image
-            src="/img/team-boardroom.png"
+            src="/img/hero-scene.jpg"
             alt="The studio team at work"
             fill
             sizes="(max-width:1024px) 100vw, 1200px"

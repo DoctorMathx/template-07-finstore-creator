@@ -42,7 +42,7 @@ export const siteConfig = {
   creator: {
     name: "Ada Nwosu",
     role: "Brand strategist & educator",
-    portrait: "/img/creator.png",
+    portrait: "/img/hero-portrait.jpg",
     shortBio:
       "I help ambitious African creators turn their expertise into premium digital products, courses, and services that sell without the burnout.",
     metric: "9,400+ students across 34 countries",
